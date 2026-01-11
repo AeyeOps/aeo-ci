@@ -1,0 +1,35 @@
+# Build outputs
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# VM sync folders (contain project-specific build artifacts)
+targets/windows-vm/sync/*
+!targets/windows-vm/sync/.gitkeep
+
+# Bun
+node_modules/
+bun.lockb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
